@@ -1,5 +1,59 @@
 .purple {
-  /* TODO: Add some style definitions for the purple class in here... */
+  color: purple;
+}
+
+/* Fancy Purple Button Styling */
+button, .fancy-btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 14px 28px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  color: #ffffff;
+  background: linear-gradient(135deg, #8b5cf6 0%, #6d28d9 50%, #4c1d95 100%);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 12px;
+  cursor: pointer;
+  outline: none;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(109, 40, 217, 0.35), 0 2px 4px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+}
+
+button::before, .fancy-btn::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.25),
+    transparent
+  );
+  transition: 0.5s;
+}
+
+button:hover::before, .fancy-btn:hover::before {
+  left: 100%;
+}
+
+button:hover, .fancy-btn:hover {
+  background: linear-gradient(135deg, #9333ea 0%, #7e22ce 50%, #581c87 100%);
+  transform: translateY(-2px) scale(1.02);
+  box-shadow: 0 8px 25px rgba(147, 51, 234, 0.5), 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+button:active, .fancy-btn:active {
+  transform: translateY(1px) scale(0.98);
+  box-shadow: 0 2px 8px rgba(109, 40, 217, 0.4);
 }
 
 /* #answer-display will have black text on a white background.
